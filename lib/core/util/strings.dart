@@ -1,0 +1,48 @@
+// lib/core/utils/strings.dart
+class AppStrings {
+  static const String placeAPIKey = "AIzaSyCe5R23dEyEIoRzaLsCTWDwWztqjazJLwA";
+  static const String strTermsURL = "http://reddonor.info/termsnConditions.html";
+  static const String strMoreAppURL = "market://search?q=pub:Mr. V Solutions";
+  static const String hello = "Hello!";
+  static const String hi = "Hi,";
+  static const String welcomeBack = "Welcome Back!";
+  static const String signInToContinue = "Sign in to continue";
+  static const String emailAddress = "Email Address";
+  static const String enterEmailAddress = "Please enter your email address";
+  static const String enterValidEmailAddress = "Please enter a valid email address";
+  static const String password = "Password";
+  static const String enterPassword = "Please enter your password";
+  static const String forgotPassword = "Forgot password?";
+  static const String logIn = "Log In";
+  static const String newUser = "New user? ";
+  static const String signUp = "Sign Up";
+  static const String createAccount = "Create an account";
+  static const String signUpToContinue = "Sign up to continue";
+  static const String name = "Name";
+  static const String mobile = "Mobile";
+  static const String email = "Email";
+  static const String confirmPassword = "Confirm Password";
+  static const String termsAndConditions = "I agree to Terms and Conditions.";
+  static const String alreadyHaveAccount = "Already have an account? ";
+  static const String acceptTermsMessage = "Please accept the Terms and Conditions";
+  static const String enterName = "Enter name";
+  static const String enterMobile = "Enter mobile";
+  static const String enterEmail = "Enter email";
+  static const String passwordTooShort = "Password too short";
+  static const String passwordsDontMatch = "Passwords don't match";
+  static const String dateOfBirth = "Date of Birth";
+  static const String selectDateOfBirth = "Please select your date of birth";
+  static const String gender = "Gender";
+  static const String male = "Male";
+  static const String female = "Female";
+  static const String other = "Other";
+  static const String bloodGroup = "Blood Group";
+  static const String selectBloodGroup = "Select your blood group";
+  static const String address = "Enter Address";
+  static const String selectAddress = "Please select your address";
+  static const String areaOfAddress = "Optional: Area of Address";
+  static const String enterArea = "Please enter your area";
+  static const String city = "City";
+  static const String enterCity = "Please enter your city";
+  static const String ageValidationMessage = "Allowed age is between 18 and 65.";
+}

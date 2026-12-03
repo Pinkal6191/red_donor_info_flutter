@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fullscreen background (fill entire screen) -->
+    <item>
+        <bitmap
+            android:gravity="fill"
+            android:src="@drawable/background"
+            android:tileMode="disabled" />
+    </item>
+
+    <!-- Centered logo/image (adjust to fit properly) -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash"
+            android:tileMode="disabled"
+            android:scaleType="fitCenter" />
+    </item>
+
+    <!-- Branding at the bottom, with margin -->
+    <item android:bottom="24dp"> <!-- Use dp to add safe spacing -->
+        <bitmap
+            android:gravity="bottom"
+            android:src="@drawable/branding"
+            android:tileMode="disabled"
+            android:scaleType="fitCenter" />
+    </item>
+</layer-list>
